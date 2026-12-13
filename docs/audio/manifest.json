@@ -1,0 +1,29 @@
+{
+  "collection": "VAYRATH Audio Identity",
+  "version": "0.1",
+  "primary_use": "notification",
+  "assets": [
+    {
+      "file": "imperial_resonance.wav",
+      "source_preview": "01_Imperial_Resonance.wav",
+      "display_name": "Imperial Resonance",
+      "role": "default_notification",
+      "duration_seconds": 2.7
+    },
+    {
+      "file": "command_signal.wav",
+      "source_preview": "02_Command_Signal.wav",
+      "display_name": "Command Signal",
+      "role": "message_notification",
+      "duration_seconds": 1.75
+    },
+    {
+      "file": "sanctum_bell.wav",
+      "source_preview": "03_Sanctum_Bell.wav",
+      "display_name": "Sanctum Bell",
+      "role": "priority_notification",
+      "duration_seconds": 3.4
+    }
+  ],
+  "integration_status": "specification_ready_binary_import_pending"
+}
